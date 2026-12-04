@@ -9,3 +9,5 @@
 Simulated design preview. [Developer Preview v0.1.0](https://github.com/Noetfield-Systems/WildCrew/releases/tag/wildcrew-dev-v0.1.0) provides a tested source archive, not a standalone runtime or desktop binary. Live runtime acceptance remains pending.
 
 [WildCrew Studio v0.3.0](https://github.com/Noetfield-Systems/WildCrew/releases/tag/wildcrew-dev-v0.3.0): local browser workspace with Ollama document review, quote validation, bounded repair, history and export. Source distribution, not native desktop installer. See [Studio guide](https://github.com/Noetfield-Systems/WildCrew/blob/main/wildcrew/STUDIO.md).
+
+Canonical product is the native OpenClaw-derived WildCrew desktop. DMG build in progress; document review is an optional developer utility, not the native product. No desktop download claimed.

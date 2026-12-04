@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "name": "WildCrew",
   "tagline": "Intelligence Unleashed",
-  "status": "development-candidate",
+  "status": "native-desktop-development",
   "core": "https://github.com/Noetfield-Systems/WildCrew",
   "ecosystem": "https://github.com/Noetfield-Systems/WildCrew-ECOSYSTEM",
   "documentation": "https://github.com/Noetfield-Systems/WildCrew/blob/main/wildcrew/README.md",
@@ -13,14 +13,16 @@
       "kind": "local-browser-workspace-source-archive",
       "prerelease": true,
       "url": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-dev-v0.3.0/WildCrew-Studio-v0.3.0.tar.gz",
-      "checksumUrl": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-dev-v0.3.0/SHA256SUMS"
+      "checksumUrl": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-dev-v0.3.0/SHA256SUMS",
+      "product": "optional document review utility"
     },
     {
       "version": "0.1.0",
       "kind": "development-source-archive",
       "prerelease": true,
       "url": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-dev-v0.1.0/WildCrew-developer-preview-v0.1.0.tar.gz",
-      "checksumUrl": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-dev-v0.1.0/SHA256SUMS"
+      "checksumUrl": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-dev-v0.1.0/SHA256SUMS",
+      "product": "developer source"
     }
   ],
   "demo": {
@@ -45,6 +47,15 @@
       "completionTokens": 111,
       "quoteSchemaVerification": "passed",
       "evidence": "https://github.com/Noetfield-Systems/WildCrew/actions/runs/47408698503"
-    }
+    },
+    "role": "optional-document-review-utility"
+  },
+  "desktop": {
+    "platform": "macOS Apple Silicon",
+    "distribution": "DMG",
+    "status": "build-in-progress",
+    "basis": "OpenClaw native macOS app",
+    "buildEvidence": "https://github.com/Noetfield-Systems/WildCrew/actions/runs/47410953047",
+    "download": null
   }
 }
