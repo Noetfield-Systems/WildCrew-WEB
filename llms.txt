@@ -1,0 +1,9 @@
+# WildCrew
+
+> Intelligence Unleashed. Development candidate, not a verified production release.
+
+- [Core](https://github.com/Noetfield-Systems/WildCrew)
+- [Ecosystem](https://github.com/Noetfield-Systems/WildCrew-ECOSYSTEM)
+- [Quickstart](https://github.com/Noetfield-Systems/WildCrew/blob/main/wildcrew/README.md)
+
+Simulated design preview. No verified downloads or live runtime acceptance yet.

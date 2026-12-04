@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "name": "WildCrew",
+  "tagline": "Intelligence Unleashed",
+  "status": "development-candidate",
+  "core": "https://github.com/Noetfield-Systems/WildCrew",
+  "ecosystem": "https://github.com/Noetfield-Systems/WildCrew-ECOSYSTEM",
+  "documentation": "https://github.com/Noetfield-Systems/WildCrew/blob/main/wildcrew/README.md",
+  "releases": "https://github.com/Noetfield-Systems/WildCrew/releases",
+  "downloads": [],
+  "demo": {
+    "path": "design/preview.html",
+    "mode": "simulated"
+  },
+  "liveRuntimeVerified": false
+}
