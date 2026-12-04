@@ -6,4 +6,4 @@
 - [Ecosystem](https://github.com/Noetfield-Systems/WildCrew-ECOSYSTEM)
 - [Quickstart](https://github.com/Noetfield-Systems/WildCrew/blob/main/wildcrew/README.md)
 
-Simulated design preview. No verified downloads or live runtime acceptance yet.
+Simulated design preview. [Developer Preview v0.1.0](https://github.com/Noetfield-Systems/WildCrew/releases/tag/wildcrew-dev-v0.1.0) provides a tested source archive, not a standalone runtime or desktop binary. Live runtime acceptance remains pending.

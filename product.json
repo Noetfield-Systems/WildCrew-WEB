@@ -7,7 +7,15 @@
   "ecosystem": "https://github.com/Noetfield-Systems/WildCrew-ECOSYSTEM",
   "documentation": "https://github.com/Noetfield-Systems/WildCrew/blob/main/wildcrew/README.md",
   "releases": "https://github.com/Noetfield-Systems/WildCrew/releases",
-  "downloads": [],
+  "downloads": [
+    {
+      "version": "0.1.0",
+      "kind": "development-source-archive",
+      "prerelease": true,
+      "url": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-dev-v0.1.0/WildCrew-developer-preview-v0.1.0.tar.gz",
+      "checksumUrl": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-dev-v0.1.0/SHA256SUMS"
+    }
+  ],
   "demo": {
     "path": "design/preview.html",
     "mode": "simulated"
