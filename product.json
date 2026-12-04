@@ -35,6 +35,16 @@
       "Node.js 22+",
       "existing Ollama local model"
     ],
-    "qualification": "CI fixtures passed; target hardware unverified"
+    "qualification": "Real Linux CPU inference smoke passed; Mac target hardware and simultaneous stream overlap unverified",
+    "liveSmoke": {
+      "model": "qwen3:0.6b",
+      "ollama": "0.40.21",
+      "environment": "GitHub Actions Linux CPU",
+      "workers": 2,
+      "wallMs": 6112,
+      "completionTokens": 111,
+      "quoteSchemaVerification": "passed",
+      "evidence": "https://github.com/Noetfield-Systems/WildCrew/actions/runs/47408698503"
+    }
   }
 }
