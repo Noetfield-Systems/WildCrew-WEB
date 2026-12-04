@@ -9,6 +9,13 @@
   "releases": "https://github.com/Noetfield-Systems/WildCrew/releases",
   "downloads": [
     {
+      "version": "0.3.0",
+      "kind": "local-browser-workspace-source-archive",
+      "prerelease": true,
+      "url": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-dev-v0.3.0/WildCrew-Studio-v0.3.0.tar.gz",
+      "checksumUrl": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-dev-v0.3.0/SHA256SUMS"
+    },
+    {
       "version": "0.1.0",
       "kind": "development-source-archive",
       "prerelease": true,
@@ -20,5 +27,14 @@
     "path": "design/preview.html",
     "mode": "simulated"
   },
-  "liveRuntimeVerified": false
+  "liveRuntimeVerified": false,
+  "studio": {
+    "launch": "bash wildcrew/start-studio.sh",
+    "localUrl": "http://127.0.0.1:18808",
+    "requires": [
+      "Node.js 22+",
+      "existing Ollama local model"
+    ],
+    "qualification": "CI fixtures passed; target hardware unverified"
+  }
 }
