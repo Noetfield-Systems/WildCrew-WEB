@@ -2,12 +2,20 @@
   "schemaVersion": 1,
   "name": "WildCrew",
   "tagline": "Intelligence Unleashed",
-  "status": "native-desktop-development",
+  "status": "native-desktop-developer-prerelease",
   "core": "https://github.com/Noetfield-Systems/WildCrew",
   "ecosystem": "https://github.com/Noetfield-Systems/WildCrew-ECOSYSTEM",
   "documentation": "https://github.com/Noetfield-Systems/WildCrew/blob/main/wildcrew/README.md",
   "releases": "https://github.com/Noetfield-Systems/WildCrew/releases",
   "downloads": [
+    {
+      "version": "0.5.0",
+      "kind": "native-macos-arm64-dmg",
+      "prerelease": true,
+      "url": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-desktop-v0.5.0/WildCrew-Desktop-0.5.0-arm64.dmg",
+      "checksumUrl": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-desktop-v0.5.0/SHA256SUMS",
+      "product": "canonical native desktop developer candidate"
+    },
     {
       "version": "0.3.0",
       "kind": "local-browser-workspace-source-archive",
@@ -53,9 +61,17 @@
   "desktop": {
     "platform": "macOS Apple Silicon",
     "distribution": "DMG",
-    "status": "build-in-progress",
+    "status": "developer-prerelease-published",
     "basis": "OpenClaw native macOS app",
     "buildEvidence": "https://github.com/Noetfield-Systems/WildCrew/actions/runs/47410953047",
-    "download": null
+    "download": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-desktop-v0.5.0/WildCrew-Desktop-0.5.0-arm64.dmg",
+    "version": "0.5.0",
+    "checksumUrl": "https://github.com/Noetfield-Systems/WildCrew/releases/download/wildcrew-desktop-v0.5.0/SHA256SUMS",
+    "release": "https://github.com/Noetfield-Systems/WildCrew/releases/tag/wildcrew-desktop-v0.5.0",
+    "sourceSha": "c6a9c9e253827bbe771f2f1c32a547ef4f5b7361",
+    "signing": "ad-hoc; not notarized",
+    "minimumOS": "macOS 26.2",
+    "interactiveMacVerified": false,
+    "artifactId": 15885307668
   }
 }
