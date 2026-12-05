@@ -3,7 +3,14 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/pages.yml]
+    paths:
+      - '.github/workflows/pages.yml'
+      - 'index.html'
+      - 'style.css'
+      - 'mark.svg'
+      - 'product.json'
+      - 'llms.txt'
+      - 'design/**'
 permissions:
   contents: read
   pages: write
